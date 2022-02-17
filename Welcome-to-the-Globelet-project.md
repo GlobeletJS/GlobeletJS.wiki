@@ -6,7 +6,7 @@ Existing tools for rendering vector maps were large, complex mono-repos that see
 But we aren't re-inventing the wheel. We are building on top of well-established standards like [vector tiles](https://github.com/mapbox/vector-tile-spec) and [MapLibre style documents](https://maplibre.org/maplibre-gl-js-docs/style-spec/).
 
 ## What is this wiki for?
-This wiki will initially focus on the roadmap going forward. Different pages will discuss the strategy and architecture to implement the highest priority tasks.
+This wiki will initially focus on the [roadmap](https://github.com/GlobeletJS/GlobeletJS/wiki/Roadmap-2022) going forward. Different pages will discuss the strategy and architecture to implement the highest priority tasks.
 
 Future pages could include example use cases and tutorials.
 

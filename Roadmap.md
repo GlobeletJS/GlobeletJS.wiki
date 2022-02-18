@@ -31,7 +31,7 @@ Proposed solutions:
 - Serialize the layer features on the Worker, and transfer them as ArrayBuffers
 - Construct a spatial index to enable faster querying for features near the cursor
 
-A data format like [flatgeobuf](https://github.com/flatgeobuf/flatgeobuf) might achieve both of these goals. It includes a spatial index, similar to a [flatbush](https://github.com/mourner/flatbush).
+We might be able to achieve both of these goals by converting the features to a format like [flatgeobuf](https://github.com/flatgeobuf/flatgeobuf). This format already includes a spatial index, similar to a [flatbush](https://github.com/mourner/flatbush).
 
 ## On-the-fly rendering modification for selected features
 

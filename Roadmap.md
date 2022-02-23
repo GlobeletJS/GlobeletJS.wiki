@@ -1,13 +1,28 @@
 # GlobeletJS Roadmap 2022
 
 Major goals for the year:
-- Add function to “fly to” a given location
+- Build example of interactivity with Natural Earth + Wikipedia data &mdash; SEE [PR #19]()
+- Add method to [“fly to” a given location](#fly-to-location)
+- Automatically show [attribution for data sources](#attribution-for-data-sources)
 - Improve [interactivity for features from vector tiles](#interactivity-for-features-from-vector-tiles)
 - Enable [on-the-fly rendering modification for selected features](#on-the-fly-rendering-modification-for-selected-features)
-- Build example of interactivity with Natural Earth + Wikipedia data
 - Add support for raster tiles
 - Optimize map sizing, ensure globe is fully covered
 - Add support for [fill-pattern](https://maplibre.org/maplibre-gl-js-docs/style-spec/layers/#paint-fill-fill-pattern)
+
+## Fly to location
+
+A user should be able to enter a location and ask Globelet to smoothly move the camera to that position.
+
+The likely use case for this method would be a "search" box, in which the user would type a street address. However, Globelet works with [geographic coordinates](https://en.wikipedia.org/wiki/Geographic_coordinate_system) (longitude and latitude). We will implement a function inputting geographic coordinates, and assume the user will incorporate a third-party [geocoding](https://en.wikipedia.org/wiki/Address_geocoding) service to find those coordinates.
+
+Camera position is controlled by [spinning-ball](https://github.com/GlobeletJS/spinning-ball). Progress on this item will be tracked there, in the [related issue](https://github.com/GlobeletJS/spinning-ball/issues/4).
+
+## Attribution for data sources
+
+Many maps on the web [lack proper attribution](https://wiki.openstreetmap.org/wiki/Lacking_proper_attribution) for their data sources. We want to make attribution easy for mapmakers&mdash;so easy they don't even have to think about it.
+
+Track progress in the [relevant issue](https://github.com/GlobeletJS/GlobeletJS/issues/16).
 
 ## Interactivity for features from vector tiles
 

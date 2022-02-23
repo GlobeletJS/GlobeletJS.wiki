@@ -1,6 +1,7 @@
 # GlobeletJS Roadmap 2022
 
 Major goals for the year:
+- Add function to “fly to” a given location
 - Improve [interactivity for features from vector tiles](#interactivity-for-features-from-vector-tiles)
 - Enable [on-the-fly rendering modification for selected features](#on-the-fly-rendering-modification-for-selected-features)
 - Build example of interactivity with Natural Earth + Wikipedia data
